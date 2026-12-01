@@ -4,8 +4,6 @@ Thinking in the Rectified Latent Manifold: Dual-Anchored Alignment for Robust Re
 ![IEEE TGRS](https://img.shields.io/badge/IEEE%20TGRS-2026-blue)
 ![Code Status](https://img.shields.io/badge/Code-Coming_Soon-orange)
 
-[Paper](assets/paper.pdf)
-
 ## 📢 Announcement
 **DAMA** has been published in **IEEE Transactions on Geoscience and Remote Sensing**.
 
